@@ -1,0 +1,4 @@
+bin/
+obj/
+data/tasks.json
+.DS_Store
